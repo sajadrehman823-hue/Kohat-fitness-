@@ -1,0 +1,6 @@
+{
+  "name": "Kohat Fitness",
+  "description": "Premium offline-secure fitness platform with BMR calculators, customized macronutrient diets, physiological/equipment-based workout suites, and local biometric progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
